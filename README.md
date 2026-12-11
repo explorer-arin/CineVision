@@ -54,7 +54,7 @@ Recommend movies that are **semantically similar** to the movie selected by the 
 
 ## 📸 Project Preview
 
-![CineVision UI](https://github.com/curious-arin/CineVision/blob/main/client/public/screenshot.png)
+![CineVision UI](https://github.com/explorer-arin/CineVision/blob/main/client/public/screenshot.png)
 
 ---
 
@@ -130,7 +130,7 @@ CineVision/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/virtual-arin/CineVision
+git clone https://github.com/explorer-arin/CineVision
 cd CineVision
 ```
 
